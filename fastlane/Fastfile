@@ -19,10 +19,16 @@ platform :ios do
     setup_circle_ci if ENV["CI"]
   end
 
-  desc "Open the release PR (commits the new AppierCrashReporter.xcframework + version)."
+  desc "Open the release PR (commits the new AppierCrashReporter.xcframework + version). " \
+       "version: the full version (1.2.3 or 1.2.3-dev.1); without it the shipped binary's " \
+       "Info.plist is read, which cannot carry the prerelease suffix."
   lane :pr_crash_reporter_sdk do |options|
     branch_name = options.fetch(:branch_name, "release_crash_reporter_sdk")
-    framework_version = get_framework_version
+    # Apple allows numbers only in the bundle version fields, so a build of 1.2.3-dev.1 reports
+    # 1.2.3 in its Info.plist. CI passes the full version; reading the binary is the fallback,
+    # where the tag would otherwise lose the suffix and take the plain release's tag.
+    framework_version = options[:version].to_s.strip
+    framework_version = get_framework_version if framework_version.empty?
 
     # version_crash_reporter_sdk.json is the podspec's version source of truth.
     File.write("../version_crash_reporter_sdk.json", { "version" => "v#{framework_version}" }.to_json)
