@@ -8,12 +8,12 @@ Appier's iOS SDKs (AppierAds, Aistra). It ships as a signed, dynamic
 pin the exact version they were built with. Its API is internal to those SDKs.
 
 This repo is generated from the private source repo `appier-crash-reporter-ios`; only the built
-framework, podspec and SPM manifest live here. Releases are opened as PRs by the source repo's CI.
+framework and SPM manifest live here. Releases are opened as PRs by the source repo's CI.
 
 ## Requirements
 
 - iOS 12.0+
-- A dynamic framework: SPM and CocoaPods embed it automatically. With manual integration, embed
+- A dynamic framework: SPM embeds it automatically. With manual integration, embed
   `AppierCrashReporter.xcframework` (**Embed & Sign**) next to the Appier SDK frameworks, in the
   version listed in the SDK's release notes.
 
@@ -23,7 +23,6 @@ Installed with the Appier SDKs:
 
 - **Swift Package Manager**: `https://github.com/appier/crash-reporter-ios.git`, resolved
   through `ads-ios-sdk` and `ads-aistra-ios`.
-- **CocoaPods**: `pod 'AppierCrashReporter'`, pulled in by `AppierAds` and `AppierAistra`.
 - **Direct download**: `AppierCrashReporterFramework.zip` from the
   [releases](https://github.com/appier/crash-reporter-ios/releases).
 
