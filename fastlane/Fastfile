@@ -1,14 +1,13 @@
 # Fastlane for the AppierCrashReporter binary-distribution repo (appier/crash-reporter-ios).
 #
-# This repo holds the shipped AppierCrashReporter.xcframework plus the podspec and SPM manifest.
-# It mirrors appier/ads-aistra-ios. The build lives in the private source repo
+# This repo holds the shipped AppierCrashReporter.xcframework plus the SPM manifest. It mirrors
+# appier/ads-aistra-ios. The build lives in the private source repo
 # (plaxieappier/appier-crash-reporter-ios); its release CI builds the signed xcframework and
 # calls `pr_crash_reporter_sdk` here. Merging that PR runs release_framework.yml (built-in token,
-# no stored secrets). `pods_crash_reporter_sdk` runs from a manual workflow in the private repo.
+# no stored secrets).
 #
 # Lanes:
 #   pr_crash_reporter_sdk       # open the release PR (new xcframework + version)
-#   pods_crash_reporter_sdk     # push the podspec to CocoaPods trunk (run from private CI)
 
 default_platform(:ios)
 
@@ -30,7 +29,7 @@ platform :ios do
     framework_version = options[:version].to_s.strip
     framework_version = get_framework_version if framework_version.empty?
 
-    # version_crash_reporter_sdk.json is the podspec's version source of truth.
+    # version_crash_reporter_sdk.json is the release tag's version source of truth.
     File.write("../version_crash_reporter_sdk.json", { "version" => "v#{framework_version}" }.to_json)
 
     sh "git checkout -b #{branch_name}"
@@ -48,14 +47,7 @@ platform :ios do
     )
   end
 
-  desc "Deploy the podspec to CocoaPods trunk."
-  lane :pods_crash_reporter_sdk do
-    Dir.chdir("..") do
-      sh "pod trunk push AppierCrashReporter.podspec --allow-warnings"
-    end
-  end
-
-  # Reads the shipped framework's version from the binary, so the tag, podspec and version file
+  # Reads the shipped framework's version from the binary, so the tag and version file
   # never drift from what was built.
   private_lane :get_framework_version do
     plist_file = "../AppierCrashReporter.xcframework/ios-arm64/AppierCrashReporter.framework/Info.plist"
