@@ -1,10 +1,9 @@
 # Runs when a release PR is merged into main (head branch release-* / prerelease-*): cuts the
 # GitHub release, a plain semver tag <version> (e.g. 1.0.0) plus a zipped
-# AppierCrashReporter.xcframework asset. Plain semver so SPM resolves it; the podspec and the
-# direct download share the tag. Mirrors appier/ads-aistra-ios.
+# AppierCrashReporter.xcframework asset. Plain semver so SPM resolves it; the direct download
+# shares the tag. Mirrors appier/ads-aistra-ios.
 #
-# This repo stores NO secrets: the release uses the built-in GITHUB_TOKEN. The CocoaPods trunk
-# push runs from the private source repo (iOS_deploy_pod.yml).
+# This repo stores NO secrets: the release uses the built-in GITHUB_TOKEN.
 name: Release framework
 
 on:
