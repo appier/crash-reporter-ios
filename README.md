@@ -12,7 +12,7 @@ framework and SPM manifest live here. Releases are opened as PRs by the source r
 
 ## Requirements
 
-- iOS 12.0+
+- iOS 13.0+
 - A dynamic framework: SPM embeds it automatically. With manual integration, embed
   `AppierCrashReporter.xcframework` (**Embed & Sign**) next to the Appier SDK frameworks, in the
   version listed in the SDK's release notes.

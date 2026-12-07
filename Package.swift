@@ -9,7 +9,7 @@ import PackageDescription
 // `@_spi(Appier)` API.
 let package = Package(
     name: "AppierCrashReporter",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v13)],
     products: [
         .library(
             name: "AppierCrashReporter",
