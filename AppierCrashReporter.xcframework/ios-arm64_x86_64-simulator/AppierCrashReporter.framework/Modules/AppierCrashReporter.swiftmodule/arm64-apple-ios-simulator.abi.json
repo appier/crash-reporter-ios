@@ -1135,16 +1135,25 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvp",
-            "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvp",
+            "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvp",
+            "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvp",
             "moduleName": "AppierCrashReporter",
             "declAttributes": [
+              "HasInitialValue",
               "HasStorage",
               "AccessControl",
               "RawDocComment"
@@ -1161,14 +1170,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Bool",
-                    "printedName": "Swift.Bool",
-                    "usr": "s:Sb"
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvg",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvg",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvg",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvg",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1188,14 +1205,22 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Bool",
-                    "printedName": "Swift.Bool",
-                    "usr": "s:Sb"
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvs",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvs",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvs",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvs",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1215,8 +1240,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvM",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbvM",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvM",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprAppliesSbSgvM",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1233,16 +1258,25 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbvp",
-            "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbvp",
+            "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvp",
+            "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvp",
             "moduleName": "AppierCrashReporter",
             "declAttributes": [
+              "HasInitialValue",
               "HasStorage",
               "AccessControl",
               "RawDocComment"
@@ -1259,14 +1293,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Bool",
-                    "printedName": "Swift.Bool",
-                    "usr": "s:Sb"
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbvg",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbvg",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvg",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvg",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1286,14 +1328,22 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Bool",
-                    "printedName": "Swift.Bool",
-                    "usr": "s:Sb"
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbvs",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbvs",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvs",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvs",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1313,8 +1363,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbvM",
-                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbvM",
+                "usr": "s:19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvM",
+                "mangledName": "$s19AppierCrashReporter0bC7ConsentV12consentGivenSbSgvM",
                 "moduleName": "AppierCrashReporter",
                 "implicit": true,
                 "spi_group_names": [
@@ -1337,20 +1387,38 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprApplies12consentGivenACSb_Sbtcfc",
-            "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprApplies12consentGivenACSb_Sbtcfc",
+            "usr": "s:19AppierCrashReporter0bC7ConsentV11gdprApplies12consentGivenACSbSg_AFtcfc",
+            "mangledName": "$s19AppierCrashReporter0bC7ConsentV11gdprApplies12consentGivenACSbSg_AFtcfc",
             "moduleName": "AppierCrashReporter",
             "declAttributes": [
               "AccessControl",
@@ -2802,6 +2870,128 @@
           },
           {
             "kind": "Var",
+            "name": "sdkTagKeys",
+            "printedName": "sdkTagKeys",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvp",
+            "mangledName": "$s19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvp",
+            "moduleName": "AppierCrashReporter",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvg",
+                "mangledName": "$s19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvg",
+                "moduleName": "AppierCrashReporter",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvs",
+                "mangledName": "$s19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvs",
+                "moduleName": "AppierCrashReporter",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvM",
+                "mangledName": "$s19AppierCrashReporter0bC7OptionsV10sdkTagKeysShySSGvM",
+                "moduleName": "AppierCrashReporter",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "requiresSDKImage",
             "printedName": "requiresSDKImage",
             "children": [
@@ -3197,7 +3387,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(sdkName:sdkVersion:release:environment:sdkImageNames:settingsSource:consentProvider:storageDirectoryName:staticTags:requiresSDKImage:compiledReporterVersion:logger:)",
+            "printedName": "init(sdkName:sdkVersion:release:environment:sdkImageNames:settingsSource:consentProvider:storageDirectoryName:staticTags:sdkTagKeys:requiresSDKImage:compiledReporterVersion:logger:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -3306,6 +3496,20 @@
               },
               {
                 "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
@@ -3360,8 +3564,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:19AppierCrashReporter0bC7OptionsV7sdkName0E7Version7release11environment0E10ImageNames14settingsSource15consentProvider016storageDirectoryF010staticTags16requiresSDKImage08compiledcG06loggerACSS_S3SSaySSGAA0bc8SettingsM0_pAA0bC7ConsentVyYbcSgSSSDyS2SGSbSSyAA0bC8LogLevelO_SStYbcSgtcfc",
-            "mangledName": "$s19AppierCrashReporter0bC7OptionsV7sdkName0E7Version7release11environment0E10ImageNames14settingsSource15consentProvider016storageDirectoryF010staticTags16requiresSDKImage08compiledcG06loggerACSS_S3SSaySSGAA0bc8SettingsM0_pAA0bC7ConsentVyYbcSgSSSDyS2SGSbSSyAA0bC8LogLevelO_SStYbcSgtcfc",
+            "usr": "s:19AppierCrashReporter0bC7OptionsV7sdkName0E7Version7release11environment0E10ImageNames14settingsSource15consentProvider016storageDirectoryF010staticTags0E7TagKeys16requiresSDKImage08compiledcG06loggerACSS_S3SSaySSGAA0bc8SettingsM0_pAA0bC7ConsentVyYbcSgSSSDyS2SGShySSGSbSSyAA0bC8LogLevelO_SStYbcSgtcfc",
+            "mangledName": "$s19AppierCrashReporter0bC7OptionsV7sdkName0E7Version7release11environment0E10ImageNames14settingsSource15consentProvider016storageDirectoryF010staticTags0E7TagKeys16requiresSDKImage08compiledcG06loggerACSS_S3SSaySSGAA0bc8SettingsM0_pAA0bC7ConsentVyYbcSgSSSDyS2SGShySSGSbSSyAA0bC8LogLevelO_SStYbcSgtcfc",
             "moduleName": "AppierCrashReporter",
             "declAttributes": [
               "AccessControl",
@@ -3613,28 +3817,28 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashCore.swift",
       "kind": "Dictionary",
-      "offset": 1356,
+      "offset": 1752,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashCore.swift",
       "kind": "Array",
-      "offset": 1401,
+      "offset": 1797,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashCore.swift",
       "kind": "Dictionary",
-      "offset": 1499,
+      "offset": 1895,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashCore.swift",
       "kind": "Array",
-      "offset": 1551,
+      "offset": 1947,
       "length": 2,
       "value": "[]"
     },
@@ -3648,177 +3852,212 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "StringLiteral",
-      "offset": 1833,
+      "offset": 1115,
+      "length": 52,
+      "value": "\"\/AppierCrashReporter.framework\/AppierCrashReporter\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 2562,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "IntegerLiteral",
-      "offset": 1865,
+      "offset": 2594,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Array",
-      "offset": 2183,
+      "offset": 2912,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Array",
-      "offset": 2212,
+      "offset": 2941,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Dictionary",
-      "offset": 2287,
+      "offset": 3016,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Dictionary",
-      "offset": 2321,
+      "offset": 3050,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Dictionary",
-      "offset": 2388,
+      "offset": 3117,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Dictionary",
-      "offset": 2423,
+      "offset": 3152,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "Dictionary",
-      "offset": 2537,
+      "offset": 3266,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
       "kind": "StringLiteral",
-      "offset": 3085,
+      "offset": 3814,
       "length": 8,
       "value": "\"image:\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 4027,
+      "length": 10,
+      "value": "\"reporter\""
+    },
+    {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "StringLiteral",
-      "offset": 2078,
+      "offset": 2274,
       "length": 26,
       "value": "\"com.appier.crashreporter\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "StringLiteral",
-      "offset": 2287,
+      "offset": 2483,
       "length": 31,
       "value": "\"com.appier.crashreporter.send\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 2920,
+      "offset": 3253,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 3000,
+      "offset": 3333,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Dictionary",
-      "offset": 3140,
+      "offset": 3473,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Dictionary",
-      "offset": 3326,
+      "offset": 3659,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Dictionary",
-      "offset": 3372,
+      "offset": 3705,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 3461,
+      "offset": 3794,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Array",
-      "offset": 3512,
+      "offset": 3845,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 3650,
+      "offset": 3983,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
+      "kind": "Array",
+      "offset": 4122,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Dictionary",
-      "offset": 14293,
+      "offset": 15139,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "Dictionary",
-      "offset": 15664,
+      "offset": 16715,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 28029,
+      "offset": 30290,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "StringLiteral",
-      "offset": 28105,
+      "offset": 30366,
       "length": 52,
       "value": "\"\/AppierCrashReporter.framework\/AppierCrashReporter\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
       "kind": "StringLiteral",
-      "offset": 35703,
+      "offset": 38340,
       "length": 7,
       "value": "\"appex\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
+      "kind": "Array",
+      "offset": 41645,
+      "length": 71,
+      "value": "[\"appier.sdk\", \"appier.platform\", \"appier.linkage\", \"appier.mechanism\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/CrashReporter.swift",
+      "kind": "Dictionary",
+      "offset": 42171,
+      "length": 55,
+      "value": "[(\"appier.platform\", \"ios\"), (\"appier.linkage\", \"dynamic\")]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
@@ -3858,35 +4097,35 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
       "kind": "IntegerLiteral",
-      "offset": 10726,
+      "offset": 11362,
       "length": 2,
       "value": "-2"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 10731,
+      "offset": 11367,
       "length": 16,
       "value": "\"__cxa_demangle\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
       "kind": "IntegerLiteral",
-      "offset": 10862,
+      "offset": 11498,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
       "kind": "IntegerLiteral",
-      "offset": 10956,
+      "offset": 11592,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/EventBuilder.swift",
       "kind": "StringLiteral",
-      "offset": 12588,
+      "offset": 14132,
       "length": 44,
       "value": "\"([a-z][a-z0-9+.-]*:\/\/[^\\s?#]*)\\?[^\\s#]*\""
     },
@@ -3963,42 +4202,42 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "IntegerLiteral",
-      "offset": 5630,
+      "offset": 7727,
       "length": 4,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "IntegerLiteral",
-      "offset": 5717,
+      "offset": 7814,
       "length": 7,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "IntegerLiteral",
-      "offset": 5805,
+      "offset": 7902,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "StringLiteral",
-      "offset": 10857,
+      "offset": 14026,
       "length": 12,
       "value": "\"production\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "Dictionary",
-      "offset": 11146,
+      "offset": 14315,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Options.swift",
       "kind": "BooleanLiteral",
-      "offset": 11192,
+      "offset": 14402,
       "length": 4,
       "value": "true"
     },
@@ -4019,63 +4258,77 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "StringLiteral",
-      "offset": 3046,
+      "offset": 3785,
       "length": 13,
       "value": "\"sample_rate\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "StringLiteral",
-      "offset": 3089,
+      "offset": 3828,
       "length": 16,
       "value": "\"cache_overflow\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "StringLiteral",
-      "offset": 3131,
+      "offset": 3870,
       "length": 12,
       "value": "\"send_error\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "StringLiteral",
-      "offset": 3176,
+      "offset": 3915,
       "length": 20,
       "value": "\"internal_sdk_error\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 4050,
+      "length": 19,
+      "value": "\"ratelimit_backoff\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "Dictionary",
-      "offset": 3274,
+      "offset": 4147,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/RateLimits.swift",
       "kind": "IntegerLiteral",
-      "offset": 3426,
+      "offset": 4299,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Sender.swift",
       "kind": "FloatLiteral",
-      "offset": 1120,
+      "offset": 1452,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Sender.swift",
       "kind": "BooleanLiteral",
-      "offset": 2245,
+      "offset": 2577,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Sender.swift",
       "kind": "IntegerLiteral",
-      "offset": 11880,
+      "offset": 14713,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Sender.swift",
+      "kind": "IntegerLiteral",
+      "offset": 15699,
       "length": 2,
       "value": "-1"
     },
@@ -4229,91 +4482,91 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Storage.swift",
       "kind": "IntegerLiteral",
-      "offset": 6394,
+      "offset": 8140,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Storage.swift",
       "kind": "IntegerLiteral",
-      "offset": 6620,
+      "offset": 8366,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Storage.swift",
       "kind": "IntegerLiteral",
-      "offset": 6624,
+      "offset": 8370,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Storage.swift",
       "kind": "BooleanLiteral",
-      "offset": 9153,
+      "offset": 11349,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4325,
+      "offset": 4446,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4329,
+      "offset": 4450,
       "length": 3,
       "value": "256"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4410,
+      "offset": 4531,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4414,
+      "offset": 4535,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4435,
+      "offset": 4556,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4441,
+      "offset": 4562,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4446,
+      "offset": 4567,
       "length": 11,
       "value": "0xEDB88320"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4470,
+      "offset": 4591,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Transport.swift",
       "kind": "IntegerLiteral",
-      "offset": 4486,
+      "offset": 4607,
       "length": 1,
       "value": "1"
     },
@@ -4322,14 +4575,14 @@
       "kind": "StringLiteral",
       "offset": 938,
       "length": 13,
-      "value": "\"0.0.1-dev.2\""
+      "value": "\"0.0.1-dev.3\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Version.swift",
       "kind": "StringLiteral",
       "offset": 1203,
       "length": 13,
-      "value": "\"0.0.1-dev.2\""
+      "value": "\"0.0.1-dev.3\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Version.swift",
@@ -4365,6 +4618,20 @@
       "offset": 2818,
       "length": 20,
       "value": "\"apcr_disable_image\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Version.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3884,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-crash-reporter-ios\/appier-crash-reporter-ios\/Sources\/AppierCrashReporter\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 3889,
+      "length": 18,
+      "value": "\"apcr_set_app_off\""
     }
   ]
 }

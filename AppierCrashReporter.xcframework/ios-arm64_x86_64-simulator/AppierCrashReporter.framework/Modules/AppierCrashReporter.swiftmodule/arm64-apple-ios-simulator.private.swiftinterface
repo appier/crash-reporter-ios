@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
-// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name AppierCrashReporter -package-name appier_crash_reporter_ios
+// swift-module-flags: -target arm64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name AppierCrashReporter -package-name appier_crash_reporter_ios
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
 import Compression
 import Foundation
@@ -32,9 +32,9 @@ import _SwiftConcurrencyShims
   @_spi(Appier) func settings() -> AppierCrashReporter.CrashReporterSettings
 }
 @_spi(Appier) public struct CrashReporterConsent : Swift.Equatable, Swift.Sendable {
-  @_spi(Appier) public var gdprApplies: Swift.Bool
-  @_spi(Appier) public var consentGiven: Swift.Bool
-  @_spi(Appier) public init(gdprApplies: Swift.Bool, consentGiven: Swift.Bool)
+  @_spi(Appier) public var gdprApplies: Swift.Bool?
+  @_spi(Appier) public var consentGiven: Swift.Bool?
+  @_spi(Appier) public init(gdprApplies: Swift.Bool? = nil, consentGiven: Swift.Bool? = nil)
   @_spi(Appier) public static func == (a: AppierCrashReporter.CrashReporterConsent, b: AppierCrashReporter.CrashReporterConsent) -> Swift.Bool
 }
 @_spi(Appier) public enum CrashReporterLogLevel : Swift.Int, Swift.Sendable {
@@ -58,15 +58,16 @@ import _SwiftConcurrencyShims
   @_spi(Appier) public var consentProvider: (@Sendable () -> AppierCrashReporter.CrashReporterConsent)?
   @_spi(Appier) public var storageDirectoryName: Swift.String
   @_spi(Appier) public var staticTags: [Swift.String : Swift.String]
+  @_spi(Appier) public var sdkTagKeys: Swift.Set<Swift.String>
   @_spi(Appier) public var requiresSDKImage: Swift.Bool
   @_spi(Appier) public var compiledReporterVersion: Swift.String
   @_spi(Appier) public var logger: (@Sendable (AppierCrashReporter.CrashReporterLogLevel, Swift.String) -> Swift.Void)?
-  @_spi(Appier) public init(sdkName: Swift.String, sdkVersion: Swift.String, release: Swift.String, environment: Swift.String = "production", sdkImageNames: [Swift.String], settingsSource: any AppierCrashReporter.CrashReporterSettingsSource, consentProvider: (@Sendable () -> AppierCrashReporter.CrashReporterConsent)? = nil, storageDirectoryName: Swift.String, staticTags: [Swift.String : Swift.String] = [:], requiresSDKImage: Swift.Bool = true, compiledReporterVersion: Swift.String = AppierCrashReporterVersion.compiled, logger: (@Sendable (AppierCrashReporter.CrashReporterLogLevel, Swift.String) -> Swift.Void)? = nil)
+  @_spi(Appier) public init(sdkName: Swift.String, sdkVersion: Swift.String, release: Swift.String, environment: Swift.String = "production", sdkImageNames: [Swift.String], settingsSource: any AppierCrashReporter.CrashReporterSettingsSource, consentProvider: (@Sendable () -> AppierCrashReporter.CrashReporterConsent)? = nil, storageDirectoryName: Swift.String, staticTags: [Swift.String : Swift.String] = [:], sdkTagKeys: Swift.Set<Swift.String>, requiresSDKImage: Swift.Bool = true, compiledReporterVersion: Swift.String = AppierCrashReporterVersion.compiled, logger: (@Sendable (AppierCrashReporter.CrashReporterLogLevel, Swift.String) -> Swift.Void)? = nil)
 }
 @_spi(Appier) public enum AppierCrashReporterVersion {
   @_spi(Appier) public static let current: Swift.String
   @_spi(Appier) @_alwaysEmitIntoClient public static var compiled: Swift.String {
-    @_spi(Appier) get { "0.0.1-dev.2" }
+    @_spi(Appier) get { "0.0.1-dev.3" }
   }
   @_spi(Appier) @_alwaysEmitIntoClient public static var isLoadedCompatible: Swift.Bool {
     @_spi(Appier) get {
@@ -83,6 +84,11 @@ import _SwiftConcurrencyShims
         typealias DisableFunction = @convention(c) (UnsafePointer<CChar>) -> Void
         let disable = unsafeBitCast(symbol, to: DisableFunction.self)
         for name in imageNames { name.withCString { disable($0) } }
+    }
+  @_spi(Appier) @_alwaysEmitIntoClient public static func turnOffApp() {
+        guard let symbol = dlsym(UnsafeMutableRawPointer(bitPattern: -2), "apcr_set_app_off") else { return }
+        typealias AppOffFunction = @convention(c) () -> Void
+        unsafeBitCast(symbol, to: AppOffFunction.self)()
     }
 }
 @_spi(Appier) @_cdecl("apcr_abi_version")
